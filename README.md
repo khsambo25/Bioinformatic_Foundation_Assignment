@@ -70,16 +70,3 @@ grep -v "^#" Homo_sapiens.GRCh38.113.gff3 | cut -f3 | sort | uniq -c | sort -nr 
 ## IGV Visualization  
 
 Load GRCh38 genome in IGV and import the GFF3 file.
-
----
-
-## 📚 References  
-
-- https://ftp.ensembl.org/pub/current_gff3/  
-- https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md  
-
----
-
-## 🏁 Conclusion  
-
-The human genome is highly annotated, reflecting biological complexity and extensive research.
